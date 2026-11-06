@@ -1,6 +1,6 @@
 # 0013 - Drop GNOME 45, support GNOME 46-50
 
-Status: Accepted (supersedes [0006](0006-support-gnome-45-to-50.md))
+Status: Superseded by [0019](0019-support-gnome-46-to-51.md) (supersedes [0006](0006-support-gnome-45-to-50.md))
 
 ## Context
 

@@ -83,7 +83,7 @@ box hold banners while open, as GNOME does for the clock menu. See
 
 ## Compatibility
 
-GNOME Shell 46-50.
+GNOME Shell 46-51.
 
 - Positioning relies on `MessageTray._bannerBin` and the `bannerAlignment`
   accessor, verified present on every branch.

@@ -19,6 +19,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   banner moved to a corner does not overlap a menu such as Quick Settings. See
   ADR [0018](docs/ADR/0018-opt-in-hold-for-same-side-menus.md).
 
+### Changed
+
+- Declare support for GNOME 51 (`shell-version` 46-51), verified against
+  gnome-shell 51.0 and 51.1. See ADR
+  [0019](docs/ADR/0019-support-gnome-46-to-51.md).
+
 ### Fixed
 
 - With default settings, a notification without an image no longer gets an
